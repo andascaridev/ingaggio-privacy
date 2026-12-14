@@ -1,6 +1,6 @@
 # INFORMATIVA SULLA PRIVACY — INGAGGIO
 
-**Ultimo aggiornamento:** 10 Dicembre 2026
+**Ultimo aggiornamento:** 14 Dicembre 2026
 
 ---
 
@@ -162,6 +162,14 @@ In entrambi i casi la condivisione funziona solo con l'Apple ID della persona in
 sviluppatore non ha accesso a questi dati, che restano tra te, i tuoi collaboratori e Apple,
 e puoi togliere un collaboratore in qualsiasi momento: da quel momento non riceve più i dati.
 
+**Quando un lavoro condiviso finisce.** Se elimini un lavoro condiviso o togli l'accesso a un
+collaboratore, lui non vede più il lavoro com'era. Se l'aveva già completato o ci aveva segnato
+un suo compenso, gli resta però un riepilogo essenziale (tipo di lavoro, data, orari, luogo, il
+cliente solo se glielo mostravi, le sue note e il suo compenso), utile per la sua contabilità. Il
+riepilogo e il compenso sono salvati solo sul suo dispositivo e, se ha iCloud attivo per
+Ingaggio, nel suo iCloud personale, così li ritrova sugli altri suoi dispositivi o reinstallando
+l'app. Può rimuoverli quando vuole dall'app.
+
 ---
 
 ## 9. CONSERVAZIONE E CANCELLAZIONE
@@ -171,7 +179,9 @@ I dati restano sul dispositivo (e, se attiva, nel tuo iCloud) finché non decidi
 Puoi cancellarli:
 
 - **uno a uno**, dall'app
-- **tutti insieme**, da Impostazioni → Ripristina → Cancella tutti i dati
+- **tutti insieme**, da Impostazioni → Ripristina → Cancella tutti i dati (i lavori che altri
+  hanno condiviso con te, con i tuoi compensi, si rimuovono invece uno a uno da Lavori →
+  Condivisi con me)
 - **dal dispositivo**, disinstallando l'app
 
 Con la sincronizzazione iCloud attiva, eliminare un elemento nell'app lo rimuove anche da
