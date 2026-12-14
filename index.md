@@ -166,9 +166,11 @@ e puoi togliere un collaboratore in qualsiasi momento: da quel momento non ricev
 collaboratore, lui non vede più il lavoro com'era. Se l'aveva già completato o ci aveva segnato
 un suo compenso, gli resta però un riepilogo essenziale (tipo di lavoro, data, orari, luogo, il
 cliente solo se glielo mostravi, le sue note e il suo compenso), utile per la sua contabilità. Il
-riepilogo e il compenso sono salvati solo sul suo dispositivo e, se ha iCloud attivo per
-Ingaggio, nel suo iCloud personale, così li ritrova sugli altri suoi dispositivi o reinstallando
-l'app. Può rimuoverli quando vuole dall'app.
+riepilogo è salvato solo sul suo dispositivo. Il suo compenso, con i dati essenziali del lavoro
+(tipo, data, orari, luogo e cliente se glielo mostravi), è salvato anche nel suo iCloud personale,
+se ha iCloud attivo per Ingaggio: così lo ritrova sugli altri suoi dispositivi o reinstallando
+l'app. Le sue note e i lavori completati senza compenso restano invece solo sul dispositivo. Può
+rimuovere tutto quando vuole dall'app.
 
 ---
 
